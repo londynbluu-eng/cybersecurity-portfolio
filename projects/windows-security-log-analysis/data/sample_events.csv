@@ -1,0 +1,6 @@
+timestamp,event_id,account,source,notes
+2026-12-15T09:00:00Z,4624,analyst01,WORKSTATION-01,Successful logon
+2026-12-15T09:03:00Z,4625,unknown_user,WORKSTATION-01,Failed logon
+2026-12-15T09:03:08Z,4625,unknown_user,WORKSTATION-01,Failed logon
+2026-12-15T09:03:15Z,4625,unknown_user,WORKSTATION-01,Failed logon
+2026-12-15T09:05:00Z,4624,analyst01,WORKSTATION-01,Successful logon
