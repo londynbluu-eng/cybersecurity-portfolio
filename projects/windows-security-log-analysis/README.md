@@ -29,11 +29,6 @@ The project will begin with a synthetic dataset created for educational purposes
 4. Assess possible explanations and identify missing evidence.
 5. Document findings, limitations, and recommended next steps.
 
-## Findings
-
-**Status:** Analysis not yet performed.
-
-Findings will be added after the sample dataset has been examined. No real-world security incident is claimed.
 
 ## Limitations
 
