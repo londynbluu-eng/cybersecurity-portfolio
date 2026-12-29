@@ -1,6 +1,3 @@
-
-SOC README raw
- · TXT
 # SOC Alert Triage & Investigation
  
 ## Project Overview
