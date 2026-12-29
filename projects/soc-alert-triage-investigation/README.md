@@ -29,7 +29,7 @@ Dataset: Synthetic training events
 No paid subscriptions or production-system access are required.
 
 Project Structure
-text
+
 soc-alert-triage-investigation/
 ├── README.md
 ├── evidence/
@@ -42,7 +42,7 @@ soc-alert-triage-investigation/
 │   ├── authentication-events.csv
 │   └── endpoint-events.csv
 └── scripts/
-    └── validate_data.py
+    └── validate_data.py//
 Investigation Workflow
 Reviewed the initial alert description.
 Examined synthetic authentication events.
