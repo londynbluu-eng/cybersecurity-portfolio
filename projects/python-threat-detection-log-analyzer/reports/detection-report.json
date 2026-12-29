@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-29T22:56:25.225417+00:00",
+  "input_file": "authentication-events.csv",
+  "events_analyzed": 12,
+  "alerts_generated": 1,
+  "detection_rule": {
+    "name": "repeated_login_failures",
+    "failure_threshold": 3,
+    "window_minutes": 5,
+    "success_followup_minutes": 10
+  },
+  "alerts": [
+    {
+      "alert_type": "repeated_login_failures",
+      "host": "WS-101",
+      "username": "j.smith",
+      "source_ip": "192.0.2.10",
+      "failure_count": 4,
+      "first_failure": "2026-12-29T09:00:00+00:00",
+      "last_failure": "2026-12-29T09:00:40+00:00",
+      "success_after_failures": true,
+      "success_timestamp": "2026-12-29T09:01:05+00:00"
+    }
+  ]
+}

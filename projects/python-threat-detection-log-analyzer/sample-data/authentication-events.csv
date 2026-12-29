@@ -1,0 +1,13 @@
+timestamp,host,username,source_ip,event_type,status
+2026-12-29T09:00:00Z,WS-101,j.smith,192.0.2.10,login,failed
+2026-12-29T09:00:12Z,WS-101,j.smith,192.0.2.10,login,failed
+2026-12-29T09:00:25Z,WS-101,j.smith,192.0.2.10,login,failed
+2026-12-29T09:00:40Z,WS-101,j.smith,192.0.2.10,login,failed
+2026-12-29T09:01:05Z,WS-101,j.smith,192.0.2.10,login,success
+2026-12-29T09:15:00Z,WS-102,m.lee,198.51.100.20,login,success
+2026-12-29T09:20:00Z,WS-102,m.lee,198.51.100.20,login,failed
+2026-12-29T09:21:10Z,WS-102,m.lee,198.51.100.20,login,success
+2026-12-29T10:00:00Z,WS-103,a.jones,192.0.2.30,login,failed
+2026-12-29T10:00:15Z,WS-103,a.jones,192.0.2.30,login,failed
+2026-12-29T10:30:00Z,WS-104,k.patel,198.51.100.40,login,success
+2026-12-29T10:45:00Z,WS-104,k.patel,198.51.100.40,login,success
