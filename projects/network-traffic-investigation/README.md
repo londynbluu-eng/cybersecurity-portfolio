@@ -66,7 +66,7 @@ The captures are public Wireshark samples and contain a sample session cookie.
 
 Detailed packet observations are recorded in `evidence/investigation-notes.md`.
 
-Raw cookie values and other potentially sensitive session data should not be published in screenshots, reports, or repository files.
+Raw cookie values are not reproduced in the written notes. Real session data should never be published.
 
 ## Skills Demonstrated
 
