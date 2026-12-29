@@ -44,7 +44,7 @@ These entries are investigative leads. The dataset lacks the detailed telemetry 
 
 ## 4. Severity Assessment
 
-**Provisional priority: High for investigation; compromise unconfirmed.**
+Priority was raised from Medium to High after reviewing the endpoint activity.
 
 Rationale:
 
