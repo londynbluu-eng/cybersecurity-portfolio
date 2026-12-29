@@ -1,0 +1,40 @@
+SOC ALERT SUMMARY
+=================
+
+Alert ID: SOC-2026-001
+Alert Name: Multiple Failed Logins Followed by Successful Login
+Severity Assigned by Alerting System: Medium
+Status: New - Awaiting Analyst Review
+
+Environment:
+Simulated corporate environment using synthetic security events.
+
+Affected Host:
+WS-014
+
+Account:
+j.smith
+
+Observed Source IP:
+192.0.2.45
+
+Alert Description:
+The monitoring system detected several failed authentication attempts
+associated with account j.smith, followed by a successful authentication
+event. The alert was generated for analyst review.
+
+Initial Questions:
+1. How many failed authentication attempts occurred?
+2. Was a successful login recorded after the failures?
+3. Do the available events support a conclusion of account compromise?
+4. What additional evidence should be reviewed?
+5. What severity and response actions would be appropriate?
+
+Data Limitations:
+This is a simulated alert summary. It does not establish that an actual
+security incident occurred. The analyst must validate the supporting
+events before drawing conclusions.
+
+Note:
+The IP address 192.0.2.45 belongs to a range reserved for documentation
+and examples. It is not intended to represent a real attacker.
