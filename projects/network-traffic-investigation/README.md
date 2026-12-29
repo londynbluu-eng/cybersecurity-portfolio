@@ -62,6 +62,8 @@ Frame 18 in `More-mDNS.cap` displays `TCP Previous segment not captured`. Wiresh
 
 ## Evidence Handling
 
+The captures are public Wireshark samples and contain a sample session cookie.
+
 Detailed packet observations are recorded in `evidence/investigation-notes.md`.
 
 Raw cookie values and other potentially sensitive session data should not be published in screenshots, reports, or repository files.
