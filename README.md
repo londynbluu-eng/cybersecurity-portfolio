@@ -1,5 +1,6 @@
 # Cybersecurity Portfolio
 
+Sabrina Searles | CompTIA Security+ | Hampton Roads, VA | www.linkedin.com/in/sabrina-searles-41083215b | Brisearles@gmail.com
 **Aspiring SOC Analyst | Defensive Security | Security Operations**
 
 Welcome to my cybersecurity portfolio. This repository documents my hands-on development in defensive cybersecurity through security investigations, log analysis, network traffic examination, and structured technical documentation.
