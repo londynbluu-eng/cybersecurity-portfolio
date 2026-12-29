@@ -26,9 +26,9 @@ Projects focused on packet analysis, network protocols, and understanding observ
 
 ### 3. Python & Security Automation
 
-**Status: Planned / In Development**
+**Completed Project**
 
-Future projects will focus on Python-based security analysis, log parsing, detection logic, and automated reporting. This section will be updated as working tools are built and tested.
+- **[Python Threat Detection & Log Analyzer](projects/python-threat-detection-log-analyzer/)** — Analyze authentication events from CSV files, detect repeated login failures, correlate subsequent successful logins, and generate structured JSON alerts. Includes synthetic sample data and four automated unit tests.
 
 ## Tools & Learning Platforms
 
