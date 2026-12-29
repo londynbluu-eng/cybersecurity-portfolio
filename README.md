@@ -1,84 +1,76 @@
 # Cybersecurity Portfolio
 
-**Aspiring Defensive Security Professional | Security Operations | Continuous Learning**
+**Aspiring SOC Analyst | Defensive Security | Security Operations**
 
-Welcome to my cybersecurity portfolio! This repository documents my ongoing development in defensive cybersecurity through hands-on labs, technical exercises, security analysis, and practical projects.
+Welcome to my cybersecurity portfolio. This repository documents my hands-on development in defensive cybersecurity through security investigations, log analysis, network traffic examination, and structured technical documentation.
 
-My goal is to develop the technical knowledge and analytical skills needed to help organizations identify suspicious activity, investigate security events, and strengthen their defenses.
+My goal is to develop the analytical and technical skills needed to identify suspicious activity, investigate security events, and help organizations strengthen their security posture.
 
-## About Me
+## Skills Directory
 
-I am building my cybersecurity foundation with a focus on defensive security, security monitoring, and investigation.
+Explore my projects by technical focus.
 
-I use structured learning environments and practical exercises to strengthen my understanding of security concepts and develop skills that I can demonstrate through documented projects.
+### 1. SOC & Security Operations
 
-I believe in continuous learning, hands-on practice, and clearly documenting both my findings and the reasoning behind them.
+Projects focused on authentication monitoring, alert triage, evidence analysis, and investigation documentation.
 
-## Current Learning Focus
+- **[Windows Security Log Analysis](projects/windows-security-log-analysis/)** —  Windows security events, authentication patterns, and documenting findings.
+- **[Linux Authentication Log Investigation](projects/linux-authentication-investigation/)** — Examine authentication-related log activity, investigate suspicious patterns, and document evidence and conclusions.
+- **[SOC Alert Triage & Investigation](projects/soc-alert-triage-investigation/)** — Investigate synthetic authentication and endpoint events, build an event timeline, assess preliminary severity, and document recommended follow-up actions.
 
-- **Defensive Security:** Understanding how organizations detect, investigate, and respond to security threats.
-- **Security Fundamentals:** Building knowledge of common threats, vulnerabilities, and defensive controls.
-- **Authentication Security:** Learning about login activity, failed authentication attempts, and suspicious access patterns.
-- **Windows Security:** Developing an understanding of Windows security events and system monitoring.
-- **Incident Response:** Learning the fundamentals of investigating suspicious activity and documenting findings.
+### 2. Network Security & Traffic Analysis
+
+Projects focused on packet analysis, network protocols, and understanding observed network activity.
+
+- **[Wireshark Network Traffic Investigation](projects/network-traffic-investigation/)** — Examine packet captures, identify network protocol activity, and document observations and investigative limitations.
+
+### 3. Python & Security Automation
+
+**Status: Planned / In Development**
+
+Future projects will focus on Python-based security analysis, log parsing, detection logic, and automated reporting. This section will be updated as working tools are built and tested.
 
 ## Tools & Learning Platforms
 
-| Tool / Platform | Focus |
+| Tool / Platform | Application |
 |---|---|
-| TryHackMe | Hands-on cybersecurity learning and labs |
-| GitHub | Project documentation and version control |
-| Windows Event Viewer | Planned practice with Windows event analysis |
-| Python | Future development for security analysis and automation |
+| Git and GitHub | Version control, project documentation, and portfolio management |
+| Python 3 | CSV validation and foundational scripting for security analysis |
+| Wireshark | Network traffic and packet analysis |
+| Terminal | Command-line workflows and file management |
+| TryHackMe | Ongoing hands-on cybersecurity learning |
 
-*Tools and skills are added to reflect my actual hands-on experience as my portfolio develops.*
+Tools are listed to reflect their use in my documented work or current learning activities. I distinguish completed projects from planned work.
 
-## Projects
+## Investigation Approach
 
-### 1. TryHackMe Learning Journal
-**Status:** In Progress
+My projects emphasize a repeatable, evidence-based workflow:
 
-Documenting my cybersecurity learning journey through lab notes, key concepts, challenges, and defensive security takeaways.
+1. Review the alert or investigation question.
+2. Examine the supplied logs or network evidence.
+3. Identify relevant patterns and correlate events.
+4. Build a timeline when appropriate.
+5. Separate observed facts from hypotheses.
+6. Document limitations and additional evidence needed.
+7. Recommend proportionate next steps.
 
-Each write-up will reflect my actual progress and focus on explaining what I learned and how the concepts apply to real-world security.
+## Current Learning Focus
 
-### 2. Windows Security Log Analysis
-**Status:** Planned
-
-A beginner defensive security project focused on examining sample Windows Security events, identifying authentication patterns, and documenting investigation findings.
-
-Planned objectives:
-- Understand relevant Windows Security event IDs.
-- Examine failed and successful logon patterns.
-- Identify activity that may warrant further investigation.
-- Document findings, limitations, and recommended follow-up actions.
-
-### 3. Future Security Projects
-**Status:** Planned
-
-As I develop my technical skills, I intend to expand this portfolio with additional practical projects involving security monitoring, log analysis, threat detection, and incident response.
-
-## My Approach
-
-My learning process emphasizes:
-
-1. Understanding the security concept.
-2. Practicing in an authorized learning environment.
-3. Analyzing evidence rather than making assumptions.
-4. Documenting findings clearly and accurately.
-5. Identifying knowledge gaps and determining the next steps.
+- Security Operations Center (SOC) alert triage
+- Windows and Linux authentication analysis
+- Network traffic investigation
+- Evidence handling and technical documentation
+- Python scripting for security analysis
+- Incident investigation and defensive security fundamentals
 
 ## Professional Goal
 
-My goal is to continue developing the knowledge and practical skills needed to pursue opportunities in defensive cybersecurity, including entry-level Security Operations Center (SOC) and security analyst roles.
-
-I am committed to building a portfolio that demonstrates consistent learning, sound analytical thinking, and a responsible approach to cybersecurity.
+I am building toward entry-level opportunities in Security Operations Center (SOC) analysis and defensive cybersecurity. This portfolio is intended to demonstrate my practical learning, analytical reasoning, documentation habits, and commitment to accurately reporting what the available evidence does—and does not—show.
 
 ## Disclaimer
 
-This portfolio is for educational and professional development purposes. All practical exercises are intended to be conducted in authorized learning environments or on systems I am permitted to test. Project descriptions accurately distinguish completed work from planned activities.
+This portfolio is for educational and professional development purposes. Synthetic datasets and lab exercises are identified as such. Findings from sample data do not establish that a real system has been compromised. Practical activities are conducted only in authorized learning environments or on systems I am permitted to examine.
 
 ---
 
-**Learning. Practicing. Documenting. Improving.**
-
+**Learning. Practicing. Investigating. Improving.**
