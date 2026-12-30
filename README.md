@@ -3,7 +3,7 @@
 Sabrina Searles | CompTIA Security+ | Hampton Roads, VA | www.linkedin.com/in/sabrina-searles-41083215b | Brisearles@gmail.com
 
 
-**SOC Analyst | Security Operations | Defensive Security | Python Security Automation**
+**Aspiring SOC Analyst | Security Operations | Defensive Security | Python Security Automation**
 
 Welcome to my cybersecurity portfolio. This repository documents my hands-on learning, technical investigations, security automation projects, and practical exercises focused on identifying suspicious activity, analyzing security events, and documenting investigation findings.
 
