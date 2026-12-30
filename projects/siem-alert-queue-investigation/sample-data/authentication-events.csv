@@ -1,0 +1,10 @@
+event_id,timestamp_utc,event_type,host,username,source_ip,result
+AUTH-001,2026-12-30T09:12:10Z,Logon,WS-014,j.smith,192.0.2.45,Failure
+AUTH-002,2026-12-30T09:13:10Z,Logon,WS-014,j.smith,192.0.2.45,Failure
+AUTH-003,2026-12-30T09:14:10Z,Logon,WS-014,j.smith,192.0.2.45,Failure
+AUTH-004,2026-12-30T09:14:37Z,Logon,WS-014,j.smith,192.0.2.45,Success
+AUTH-005,2026-12-30T11:01:30Z,Logon,WS-031,m.patel,198.51.100.24,Failure
+AUTH-006,2026-12-30T11:02:00Z,Logon,WS-031,m.patel,198.51.100.24,Failure
+AUTH-007,2026-12-30T11:03:00Z,Logon,WS-031,m.patel,198.51.100.24,Failure
+AUTH-008,2026-12-30T11:04:00Z,Logon,WS-031,m.patel,198.51.100.24,Failure
+AUTH-009,2026-12-30T11:04:30Z,Logon,WS-031,m.patel,198.51.100.24,Failure

@@ -1,0 +1,4 @@
+alert_id,created_at_utc,alert_name,initial_severity,host,username,source_ip,status,assigned_to
+SIEM-001,2026-12-30T09:15:10Z,Repeated failures followed by success,Medium,WS-014,j.smith,192.0.2.45,New,Unassigned
+SIEM-002,2026-12-30T10:22:00Z,Unusual PowerShell execution,High,WS-022,a.lee,192.0.2.80,Escalated,SOC Analyst 1
+SIEM-003,2026-12-30T11:05:30Z,Repeated authentication failures,Medium,WS-031,m.patel,198.51.100.24,New,Unassigned

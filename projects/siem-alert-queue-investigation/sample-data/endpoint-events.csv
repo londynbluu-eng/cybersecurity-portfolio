@@ -1,0 +1,6 @@
+event_id,timestamp_utc,event_type,host,username,process_name,parent_process,command_line
+END-001,2026-12-30T10:20:10Z,ProcessStart,WS-022,a.lee,powershell.exe,explorer.exe,powershell.exe -File C:\Users\a.lee\Downloads\maintenance.ps1
+END-002,2026-12-30T10:20:12Z,ProcessStart,WS-022,a.lee,cmd.exe,powershell.exe,cmd.exe /c whoami
+END-003,2026-12-30T10:21:05Z,ProcessStart,WS-022,a.lee,powershell.exe,explorer.exe,powershell.exe -ExecutionPolicy Bypass -File C:\Users\a.lee\Downloads\unknown-script.ps1
+END-004,2026-12-30T10:21:08Z,ProcessStart,WS-022,a.lee,whoami.exe,powershell.exe,whoami.exe
+END-005,2026-12-30T10:21:15Z,ProcessStart,WS-022,a.lee,ipconfig.exe,powershell.exe,ipconfig.exe /all
