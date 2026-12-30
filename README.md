@@ -17,9 +17,9 @@ Explore my projects by technical focus.
 
 Projects focused on authentication monitoring, alert triage, evidence analysis, and investigation documentation.
 
-- **[Windows Security Log Analysis](projects/windows-security-log-analysis/)** —  Windows security events, authentication patterns, and documenting findings. Threat hunting in synthetic Windows logon events with Python, detecting repeated failures, correlating later successes and validating the logic with six unit tests.
+- **[Windows Security Log Analysis](projects/windows-security-log-analysis/)** —  Threat hunting in synthetic Windows logon events with Python, detecting repeated failures, correlating later successes and validating the logic with six unit tests.
 - **[Linux Authentication Log Investigation](projects/linux-authentication-investigation/)** — Examine authentication-related log activity, investigate suspicious patterns, and document evidence and conclusions.
-- **[SOC Alert Triage & Investigation](projects/soc-alert-triage-investigation/)** — Investigate synthetic authentication and endpoint events, build an event timeline, assess preliminary severity, and document recommended follow-up actions.
+- **[SOC Alert Triage & Investigation](projects/soc-alert-triage-investigation/)** — Investigate synthetic authentication and endpoint events, build an event timeline, assess preliminary severity, and document recommended follow-up actions. Includes Python event correlation with seven automated tests.
 
 ### 2. Network Security & Traffic Analysis
 
