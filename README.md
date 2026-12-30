@@ -41,7 +41,7 @@ Projects focused on packet analysis, network protocols, and understanding observ
 | Python 3 | CSV validation and foundational scripting for security analysis |
 | Wireshark | Network traffic and packet analysis |
 | Terminal | Command-line workflows and file management |
-| TryHackMe | Ongoing hands-on cybersecurity learning |
+
 
 Tools are listed to reflect their use in my documented work or current learning activities. I distinguish completed projects from planned work.
 
