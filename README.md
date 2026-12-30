@@ -3,76 +3,125 @@
 Sabrina Searles | CompTIA Security+ | Hampton Roads, VA | www.linkedin.com/in/sabrina-searles-41083215b | Brisearles@gmail.com
 
 
-**Aspiring SOC Analyst | Defensive Security | Security Operations**
+**SOC Analyst | Security Operations | Defensive Security | Python Security Automation**
 
-Welcome to my cybersecurity portfolio. This repository documents my hands-on development in defensive cybersecurity through security investigations, log analysis, network traffic examination, and structured technical documentation.
+Welcome to my cybersecurity portfolio. This repository documents my hands-on learning, technical investigations, security automation projects, and practical exercises focused on identifying suspicious activity, analyzing security events, and documenting investigation findings.
 
-My goal is to develop the analytical and technical skills needed to identify suspicious activity, investigate security events, and help organizations strengthen their security posture.
+My goal is to develop the technical and analytical skills required for an entry-level **SOC Analyst or Security Operations role** through practical projects, structured investigations, and continuous learning.
+
+All projects are designed for educational purposes and use synthetic datasets, controlled exercises, or authorized lab environments.
+
+---
 
 ## Skills Directory
 
-Explore my projects by technical focus.
-
 ### 1. SOC & Security Operations
 
-Projects focused on authentication monitoring, alert triage, evidence analysis, and investigation documentation.
+Projects focused on reviewing security events, investigating suspicious activity, managing alerts, and documenting findings.
 
-- **[Windows Security Log Analysis](projects/windows-security-log-analysis/)** —  Threat hunting in synthetic Windows logon events with Python, detecting repeated failures, correlating later successes and validating the logic with six unit tests.
-- **[Linux Authentication Log Investigation](projects/linux-authentication-investigation/)** — Examine authentication-related log activity, investigate suspicious patterns, and document evidence and conclusions.
-- **[SOC Alert Triage & Investigation](projects/soc-alert-triage-investigation/)** — Investigate synthetic authentication and endpoint events, build an event timeline, assess preliminary severity, and document recommended follow-up actions. Includes Python event correlation with seven automated tests.
+| Project | Skills Demonstrated |
+|---|---|
+| [SIEM Alert Queue Investigation & Case Management](projects/siem-alert-queue-investigation/) | Alert queue validation, severity tracking, analyst assignment, escalation, case documentation, Python testing |
+| [SOC Alert Triage & Investigation](projects/soc-alert-triage-investigation/) | Security event correlation, alert generation, investigation workflows, evidence-based triage |
+| [Windows Security Log Analysis](projects/windows-security-log-analysis/) | Windows authentication events, failed logon analysis, suspicious login patterns, threat hunting |
+| [Linux Authentication Log Investigation](projects/linux-authentication-investigation/) | Authentication log review, failed login investigation, Linux security fundamentals |
 
 ### 2. Network Security & Traffic Analysis
 
-Projects focused on packet analysis, network protocols, and understanding observed network activity.
+Projects focused on examining network activity, understanding traffic patterns, and investigating potentially suspicious communications.
 
-- **[Wireshark Network Traffic Investigation](projects/network-traffic-investigation/)** — Examine packet captures, identify network protocol activity, and document observations and investigative limitations.
+| Project | Skills Demonstrated |
+|---|---|
+| [Wireshark Network Traffic Investigation](projects/network-traffic-investigation/) | Packet analysis, protocol inspection, network traffic investigation, suspicious activity review |
 
 ### 3. Python & Security Automation
 
-**Completed Project**
+Projects focused on building scripts that analyze security data, identify suspicious patterns, and produce structured findings.
 
-- **[Python Threat Detection & Log Analyzer](projects/python-threat-detection-log-analyzer/)** — Analyze authentication events from CSV files, detect repeated login failures, correlate subsequent successful logins, and generate structured JSON alerts. Includes synthetic sample data and four automated unit tests.
+| Project | Skills Demonstrated |
+|---|---|
+| [Python Threat Detection & Log Analyzer](projects/python-threat-detection-log-analyzer/) | CSV log parsing, repeated authentication failure detection, event correlation, JSON alert reporting, automated testing |
+
+---
+
+## Featured Project: SIEM Alert Queue Investigation
+
+**Objective:** Simulate a SOC workflow for reviewing alerts, assigning investigation ownership, tracking case status, and documenting analyst findings.
+
+**Key capabilities:**
+- Load and validate a structured alert queue using Python.
+- Review alerts by severity, host, status, and assigned analyst.
+- Assign alerts and update case statuses.
+- Preserve existing escalation status when reassigning a case.
+- Record timestamped investigation notes in Markdown.
+- Test case-management behavior using Python's `unittest` framework.
+
+**Validation:** Seven automated case-management tests passed in the latest verified run.
+
+**Technologies:** Python 3, CSV, Markdown, `argparse`, `pathlib`, `datetime`, `unittest`, Git, and GitHub.
+
+[Explore the SIEM project and its documentation](projects/siem-alert-queue-investigation/)
+
+---
 
 ## Tools & Learning Platforms
 
-| Tool / Platform | Application |
+| Tool or Technology | Application |
 |---|---|
-| Git and GitHub | Version control, project documentation, and portfolio management |
-| Python 3 | CSV validation and foundational scripting for security analysis |
-| Wireshark | Network traffic and packet analysis |
-| Terminal | Command-line workflows and file management |
+| Python 3 | Log analysis, event correlation, detection logic, automation, and testing |
+| Wireshark | Network packet inspection and traffic analysis |
+| Git & GitHub | Version control, source code management, documentation, and portfolio development |
+| macOS Terminal | Command-line workflows, script execution, testing, and Git operations |
 
+I prioritize practical application, reproducible results, readable code, and clear documentation.
 
-Tools are listed to reflect their use in my documented work or current learning activities. I distinguish completed projects from planned work.
+---
 
 ## Investigation Approach
 
-My projects emphasize a repeatable, evidence-based workflow:
+My projects follow a structured investigation process:
 
-1. Review the alert or investigation question.
-2. Examine the supplied logs or network evidence.
-3. Identify relevant patterns and correlate events.
-4. Build a timeline when appropriate.
-5. Separate observed facts from hypotheses.
-6. Document limitations and additional evidence needed.
-7. Recommend proportionate next steps.
+1. **Define the objective** — Identify the security question or behavior being investigated.
+2. **Collect the evidence** — Work with relevant logs, event records, or network traffic.
+3. **Validate the data** — Check data quality, required fields, timestamps, and relevant indicators.
+4. **Analyze activity** — Identify suspicious patterns, correlate related events, and evaluate potential explanations.
+5. **Document findings** — Record observations, supporting evidence, limitations, and recommended next steps.
+6. **Test the workflow** — Validate scripts and expected behavior with repeatable tests where applicable.
+7. **Communicate the outcome** — Produce readable reports and distinguish confirmed observations from unverified hypotheses.
+
+The objective is not simply to generate an alert. It is to explain why an activity deserves attention, what the available evidence supports, and what should be investigated next.
+
+---
 
 ## Current Learning Focus
 
-- Security Operations Center (SOC) alert triage
-- Windows and Linux authentication analysis
-- Network traffic investigation
-- Evidence handling and technical documentation
-- Python scripting for security analysis
-- Incident investigation and defensive security fundamentals
+My current focus is strengthening the skills needed for entry-level SOC and Security Operations work:
+
+- Security event analysis and correlation
+- Windows and Linux authentication investigations
+- SIEM alert triage and case management
+- Python-based detection and security automation
+- Network traffic analysis
+- Risk-based prioritization and investigation documentation
+- Testing, validation, and reproducible security workflows
+
+I continue to expand this portfolio as I develop my technical capabilities.
+
+---
 
 ## Professional Goal
 
-I am building toward entry-level opportunities in Security Operations Center (SOC) analysis and defensive cybersecurity. This portfolio is intended to demonstrate my practical learning, analytical reasoning, documentation habits, and commitment to accurately reporting what the available evidence does—and does not—show.
+I am working toward an entry-level **SOC Analyst, Security Operations Analyst, or related defensive cybersecurity position**.
+
+My portfolio demonstrates practical exercises in log analysis, alert investigation, Python automation, event correlation, and technical documentation. I aim to build on these foundations through continued hands-on learning and increasingly realistic investigation scenarios.
+
+---
 
 ## Disclaimer
 
-This portfolio is for educational and professional development purposes. Synthetic datasets and lab exercises are identified as such. Findings from sample data do not establish that a real system has been compromised. Practical activities are conducted only in authorized learning environments or on systems I am permitted to examine.
+This portfolio is intended for educational and professional development purposes. Synthetic datasets and simulated events are used where applicable. Projects do not represent production security monitoring, verified real-world incidents, or authorized professional engagements unless explicitly stated.
+
+All investigations are conducted using synthetic data, controlled lab environments, or appropriately authorized resources.
 
 ---
 
