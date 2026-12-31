@@ -68,9 +68,16 @@ The query returned one matching account:
 | Source IP | `198.51.100.24` |
 | Failed logins | 4 |
 | Successful logins | 1 |
-![Detection results](evidence/detection-results.png)
 
-![Event timeline](evidence/timeline.png)
+![Event ingestion](evidence/01-authentication-event-ingestion.png)
+
+![Detection results](evidence/02-repeated-failures-followed-by-success.png)
+
+![Outcomes by user](evidence/03-authentication-outcomes-by-user.png)
+
+![Failed logins by source IP](evidence/04-failed-logins-by-source-ip.png)
+
+![j.smith timeline](evidence/05-j-smith-authentication-timeline.png)
 
 A separate timeline search confirmed that the four failed logins occurred before the successful login.
 
