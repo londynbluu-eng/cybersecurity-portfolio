@@ -68,6 +68,9 @@ The query returned one matching account:
 | Source IP | `198.51.100.24` |
 | Failed logins | 4 |
 | Successful logins | 1 |
+![Detection results](evidence/detection-results.png)
+
+![Event timeline](evidence/timeline.png)
 
 A separate timeline search confirmed that the four failed logins occurred before the successful login.
 
