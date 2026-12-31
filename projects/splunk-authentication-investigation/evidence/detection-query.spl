@@ -1,0 +1,9 @@
+source="authentication_events.csv" index="main"
+| stats
+    count(eval(result="failed")) AS failed_logins
+    count(eval(result="success")) AS successful_logins
+    values(source_ip) AS source_ips
+    values(extracted_host) AS workstations
+    by username
+| where failed_logins >= 3 AND successful_logins >= 1
+| table username workstations source_ips failed_logins successful_logins

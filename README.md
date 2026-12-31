@@ -22,6 +22,7 @@ Projects focused on reviewing security events, investigating suspicious activity
 | Project | Skills Demonstrated |
 |---|---|
 | [SIEM Alert Queue Investigation & Case Management](projects/siem-alert-queue-investigation/) | Alert queue validation, severity tracking, analyst assignment, escalation, case documentation, Python testing |
+| [Splunk Authentication Investigation](projects/splunk-authentication-investigation/) | Splunk Cloud, SPL detection queries, authentication anomaly analysis, field validation, timeline review, incident reporting |
 | [SOC Alert Triage & Investigation](projects/soc-alert-triage-investigation/) | Security event correlation, alert generation, investigation workflows, evidence-based triage |
 | [Windows Security Log Analysis](projects/windows-security-log-analysis/) | Windows authentication events, failed logon analysis, suspicious login patterns, threat hunting |
 | [Linux Authentication Log Investigation](projects/linux-authentication-investigation/) | Authentication log review, failed login investigation, Linux security fundamentals |
