@@ -9,7 +9,7 @@
 - **Index:** `main`
 - **Source type:** `csv`
 - **Disposition:** Suspicious pattern identified; further investigation required
-- - **MITRE ATT&CK:** T1110 – Brute Force (possible; not confirmed)
+- **MITRE ATT&CK:** T1110 – Brute Force (possible; not confirmed)
 - **Environment:** Training lab; no real user or production system was investigated
 
 ## 1. Objective
