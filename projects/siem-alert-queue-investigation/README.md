@@ -39,7 +39,6 @@ siem-alert-queue-investigation/
 │   └── manage_case.py
 ├── cases/
 │   └── SIEM-002.md
-├── evidence/
 ├── reports/
 │   └── test-results.md
 └── tests/
